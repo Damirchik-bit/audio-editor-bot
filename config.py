@@ -1,0 +1,4 @@
+TOKEN = "8633210677:AAGfPMPencC9Ajsu9rnrC9suOSw6JRMPi1E"
+ADMIN_ID = 8395113985
+CHANNEL_LINK = "https://t.me/vremenovsyo"
+CHANNEL_USERNAME = "@vremenovsyo"
